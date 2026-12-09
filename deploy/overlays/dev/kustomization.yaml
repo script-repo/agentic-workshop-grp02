@@ -7,7 +7,7 @@ resources:
 images:
   - name: ghcr.io/script-repo/agentic-workshop-grp02
     newName: ghcr.io/script-repo/agentic-workshop-grp02 # {"$imagepolicy": "kommander-flux:right-of-way-grp02-dev:name"}
-    newTag: main-fa11f0b-1796793232 # {"$imagepolicy": "kommander-flux:right-of-way-grp02-dev:tag"}
+    newTag: main-6dd076c-1796841815 # {"$imagepolicy": "kommander-flux:right-of-way-grp02-dev:tag"}
 configMapGenerator:
   - name: right-of-way-config
     literals:
