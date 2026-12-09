@@ -45,7 +45,7 @@ spec:
       messageTemplate: |
         flux: roll dev to new image
 
-        {{ .Changed.Summary }}
+        Automated image update
     push:
       branch: main
   update:
