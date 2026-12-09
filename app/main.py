@@ -9,7 +9,7 @@ import os
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 TEAM = "grp02"
-GREETING = "Hello from Vegetation Triage"  # Lab 0 smoke test: change only this heading.
+GREETING = "Vegetation Triage | Team VegeTales"  # Lab 0 smoke test: change only this heading.
 
 
 def page() -> str:
