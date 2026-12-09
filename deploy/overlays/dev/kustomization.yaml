@@ -1,0 +1,15 @@
+# DEV: Flux ImageUpdateAutomation rewrites the two marked lines automatically. Do not hand-edit them.
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: right-of-way-grp02-dev
+resources:
+  - ../../base
+images:
+  - name: ghcr.io/script-repo/agentic-workshop-grp02
+    newName: ghcr.io/script-repo/agentic-workshop-grp02 # {"$imagepolicy": "kommander-flux:right-of-way-grp02-dev:name"}
+    newTag: __SEED_TAG__ # {"$imagepolicy": "kommander-flux:right-of-way-grp02-dev:tag"}
+configMapGenerator:
+  - name: right-of-way-config
+    literals:
+      - APP_ENV=dev
+      - TEAM=grp02

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "nai/db-uep-1",
+  "provider": {
+    "nai": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Nutanix Enterprise AI (lab)",
+      "options": {
+        "baseURL": "{env:NAI_BASE_URL}",
+        "apiKey": "{env:NAI_API_KEY}"
+      },
+      "models": {
+        "db-uep-1": { "name": "Lab model (private endpoint)" }
+      }
+    }
+  },
+  "permission": {
+    "edit": "allow",
+    "bash": {
+      "*": "ask",
+      "git status*": "allow",
+      "git diff*": "allow",
+      "git log*": "allow",
+      "git push*": "deny",
+      "kubectl *": "deny",
+      "flux *": "deny",
+      "gh *": "deny",
+      "sudo *": "deny",
+      "rm -rf*": "deny"
+    },
+    "webfetch": "deny"
+  }
+}

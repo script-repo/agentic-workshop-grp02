@@ -1,0 +1,1 @@
+2026-12-09 applied lab-agent-pack 0.3.0; backup: pack-backup

@@ -1,0 +1,2 @@
+# Topic 02 commands
+`catch-up.sh cp1-spec|cp2-mvp APPLY`: local copies from clean checkout; never pushes. `smoke.sh`: HTTP health and heading. `check-build.py`: exact browser-facing build badge. `promote.sh`: open a target-only QA/Prod approval PR from an authorized account. `rehearse-queue.py`: disposable local Git fixture, not a live agent runner. `k3s-topic02-rehearsal.sh`: hosted scratch workflow only; never run with team repo credentials.

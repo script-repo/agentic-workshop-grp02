@@ -1,0 +1,8 @@
+# Which topic skills each pack agent may load (space separated). Used by agents/tools/apply-pack.sh.
+# Uses the standard pack skills; domain requirements are in AGENTS.md and the prompt sheets.
+spec-writer:
+data-forger:
+builder:
+tester:
+red-teamer:
+queue-runner:

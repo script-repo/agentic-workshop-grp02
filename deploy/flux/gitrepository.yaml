@@ -1,0 +1,12 @@
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: GitRepository
+metadata:
+  name: right-of-way-grp02
+  namespace: kommander-flux
+spec:
+  interval: 1m
+  url: ssh://git@github.com/script-repo/agentic-workshop-grp02.git
+  ref:
+    branch: main
+  secretRef:
+    name: right-of-way-grp02-deploy-key   # [FACILITATOR SETUP] SSH deploy key WITH write access (image automation pushes)
