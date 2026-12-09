@@ -67,7 +67,7 @@ def intake(db, raw, mode):
         h,c,u=extract(note,mode)
         score=WEIGHTS[u]+(5 if c=="concern" else 0)
         reason=f"{u.title()} · {h} · clearance {c} (score {score})"
-        db.execute("""INSERT OR IGNORE INTO notes (segment,note,hazard,clearance,urgency,score,reason)
+        db.execute("""INSERT OR REPLACE INTO notes (segment,note,hazard,clearance,urgency,score,reason)
                        VALUES (?,?,?,?,?,?,?)""",(segment,note,h,c,u,score,reason))
     return len(rows)
 
