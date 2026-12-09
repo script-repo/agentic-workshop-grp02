@@ -7,7 +7,7 @@ resources:
 images:
   - name: ghcr.io/script-repo/agentic-workshop-grp02
     newName: ghcr.io/script-repo/agentic-workshop-grp02
-    newTag: __SEED_TAG__
+    newTag: main-fa11f0b-1796793232
 configMapGenerator:
   - name: right-of-way-config
     literals:
